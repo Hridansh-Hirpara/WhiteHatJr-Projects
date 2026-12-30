@@ -1,0 +1,19 @@
+import numpy as np
+import pandas as pd
+from matplotlib import pyplot as plt
+
+insulin_df = pd.read_csv("insulin.csv")
+
+insulin_top5 = insulin_df.head(10)
+print(insulin_top5)
+
+name = insulin_top5['Glucose']
+number = insulin_top5['BMI']
+
+plt.xlabel("Glucose")
+plt.xticks(rotation = 'vertical')
+plt.ylabel("BMI")
+
+label = name
+value = number
+plt.bar(label, value, width = 5, color = ('red', 'orange', 'yellow', 'cyan', 'pink'))

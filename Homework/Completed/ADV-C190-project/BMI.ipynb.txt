@@ -1,0 +1,19 @@
+import numpy as np
+import pandas as pd
+from matplotlib import pyplot as plt
+
+bmi_df = pd.read_csv("bmi.csv")
+
+bmi_top5 = bmi_df.head(5)
+print(bmi_top5)
+
+name = bmi_top5['Age']
+number = bmi_top5['BMI']
+
+plt.xlabel("Age")
+plt.xticks(rotation = 'vertical')
+plt.ylabel("BMI")
+
+label = name
+value = number
+plt.bar(label, value, width = 0.4, color = ('red', 'orange', 'yellow', 'cyan', 'pink'))

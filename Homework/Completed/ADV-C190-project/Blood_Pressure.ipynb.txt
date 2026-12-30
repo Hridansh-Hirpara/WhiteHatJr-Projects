@@ -1,0 +1,19 @@
+import numpy as np
+import pandas as pd
+from matplotlib import pyplot as plt
+
+bp_df = pd.read_csv("blood_pressure.csv")
+
+bp_top5 = bp_df.head(5)
+print(bp_top5)
+
+name = bp_top5['Age']
+number = bp_top5['BMI']
+
+plt.xlabel("Age")
+plt.xticks(rotation = 'vertical')
+plt.ylabel("BMI")
+
+label = name
+value = number
+plt.bar(label, value, width = 0.4, color = ('red', 'orange', 'yellow', 'cyan', 'pink'))

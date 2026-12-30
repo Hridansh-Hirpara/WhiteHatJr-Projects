@@ -1,0 +1,32 @@
+Test case --- 1
+Number of Spawn Cars --- 10
+Collision --- Yes
+Time (seconds) --- 17.6
+
+Test case --- 2
+Number of Spawn Cars --- 20
+Collision --- Yes
+Time (seconds) --- 8.7
+
+Test case --- 3
+Number of Spawn Cars --- 30
+Collision --- Yes
+Time (seconds) --- 17.8
+
+Test case --- 4
+Number of Spawn Cars --- 40
+Collision --- Yes
+Time (seconds) --- 14.9
+Intensity --- 10624
+
+Test case --- 5
+Number of Spawn Cars --- 50 
+Collision --- Yes
+Time (seconds) --- 9.9
+Intensity --- 16509
+
+Test case --- 6
+Number of Spawn Cars --- 100
+Collision --- Yes
+Time (seconds) --- 8.3
+Intensity --- 2116
